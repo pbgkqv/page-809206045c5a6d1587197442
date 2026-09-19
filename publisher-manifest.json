@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "cd1267514348f7087457a582",
+  "owner": "pbgkqv",
+  "repo": "page-809206045c5a6d1587197442",
+  "title": "xip",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "809206045c5a6d1587197442",
+      "a": "xip",
+      "b": "clash verge免费节点订阅",
+      "entity": "xip",
+      "brand": "xip",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4101e015901e8b40aeba6b55c1505343f7fed0423e8b0df3649389f4c0072cd7",
+      "content": {
+        "primary_entity": "xip",
+        "keyword1": "xip",
+        "keyword2": "clash verge免费节点订阅",
+        "content": {
+          "AI_DESCRIPTION": "，围绕订阅导入、设备适配与套餐周期提供清晰指引，基础版¥15/月适合轻量使用，旗舰版¥35/月覆盖多设备与流媒体场景，团队版¥85/月满足高流量与定制路由需求，按年付更经济。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HERO_INTRO": "xip 面向个人与团队提供多档加速套餐，支持 Clash Verge 等主流客户端导入订阅，按流量、设备数与线路类型区分版本，方便按实际用量挑选。",
+          "AI_VISUAL_TITLE": "xip 套餐与订阅指南",
+          "AI_HIGHLIGHT_1": "三档套餐按流量区分",
+          "AI_HIGHLIGHT_2": "支持多台设备同时在线",
+          "AI_HIGHLIGHT_3": "Clash Verge 订阅导入",
+          "AI_FEATURES_TITLE": "套餐与适配要点",
+          "AI_FEATURES_INTRO": "从用量、设备数与线路需求出发，对比三档套餐的核心差异。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TEXT_1": "100GB、300GB、1000GB 三档月流量，对应基础、旗舰与团队使用。",
+          "AI_FEATURE_TITLE_2": "设备数随套餐提升",
+          "AI_FEATURE_TEXT_2": "基础版 3 台，旗舰版 5 台，团队版 20 台，按常连设备数量匹配。",
+          "AI_FEATURE_TITLE_3": "线路差异按需升级",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，团队版提供 VIP 高带宽节点与定制路由。",
+          "AI_CLIENTS_TITLE": "客户端导入选择",
+          "AI_CLIENTS_INTRO": "Clash Verge 可通过订阅链接导入配置，Windows、macOS 与 Linux 均可用；移动端可配合 Clash Meta 类客户端，按设备选择对应版本。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；按年付分别为 ¥150/年、¥350/年、¥850/年，适合长期使用。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "按用量与设备数选定套餐后，完成订阅导入与客户端配置。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据月流量、在线设备数与线路需求，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TEXT_2": "查看操作系统与客户端版本要求，确认 Clash Verge 可正常导入订阅。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "依客户端帮助文档粘贴订阅地址，更新配置后即可连接使用。",
+          "AI_CLOSING_TITLE": "选好套餐即开始",
+          "AI_CLOSING_TEXT": "按用量挑选版本，导入订阅后即可在支持的设备上连接。",
+          "AI_FAQ_INTRO": "套餐对比、设备限制与订阅导入。",
+          "AI_FAQ_ANSWER_1": "按设备数量与月流量估算：3 台以内选基础版，5 台左右选旗舰版，10 台以上或团队共享选团队版。",
+          "AI_FAQ_ANSWER_2": "按年付有明显优惠，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付可节省一定开支。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中导入订阅地址或配置文件，按客户端文档提示完成更新，即可同步节点与套餐信息。",
+          "AI_FAQ_ANSWER_4": "旗舰版采用 IPLC 专线并进行游戏加速优化，适合对延迟敏感的场景；基础版使用普通线路节点池。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供 VIP 高带宽节点、企业定制路由与专属客户经理服务。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "月付和年付价格差多少？",
+          "AI_FAQ_QUESTION_3": "订阅导入后怎么更新节点？",
+          "AI_FAQ_QUESTION_4": "游戏加速推荐哪个套餐？",
+          "AI_FAQ_QUESTION_5": "团队版适合多少设备使用？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "6fd7bcab687d56a7a07ded6c13e24ddb843d485242689a2d81a2dfec3cbf41a6",
+    "sitemap.xml": "8b9ab9b44e3fc14e21839d740b660deb78586f5ef28932985559332a4d8964dd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "5326b93eb9ad2e43fe575aec30311dc2932c343679b39fe179022eab7a384d9d"
+}
